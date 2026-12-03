@@ -19,3 +19,6 @@
 - peeking
 - inf dash
 - inf ability
+- dumb enemy
+- inf ult
+- always crit 
